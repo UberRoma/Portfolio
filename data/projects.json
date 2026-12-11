@@ -1,0 +1,21 @@
+{
+  "owner": {
+    "name": "Роман Касьяненко",
+    "role": "UX/UI та веб-дизайнер",
+    "email": "kasjanenkoroma@gmail.com",
+    "bio": "Проєктую інтерфейси, які конвертують і запам’ятовуються: від досліджень до дизайн-систем і живих сайтів."
+  },
+"projects": [
+    {
+      "id": "cafe",
+      "title": "Сайт для кав’ярні",
+      "year": "2026",
+      "role": "UI/UX & Front-end",
+      "tags": ["Landing Page", "UI/UX", "HTML/CSS", "JavaScript"],
+      "cover": "assets/projects/hero.webp",
+      "description": "Адаптивний сайт кав’ярні з інтерактивним вибором і бронюванням столика на схемі залу. Дизайн у Figma, адаптивна верстка та клієнтська логіка реалізовані вручну.",
+      "link": "https://uberroma.github.io/Cafe/",
+      "featured": true
+    }
+  ]
+}

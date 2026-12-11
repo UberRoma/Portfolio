@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Портфоліо — UX/UI та веб-дизайнер</title>
+    <meta name="description" content="Портфоліо UX/UI та веб-дизайнера: продуктові інтерфейси, дизайн-системи та сайти.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Playfair+Display:ital,wght@1,500&family=JetBrains+Mono:wght@400&display=swap&subset=cyrillic" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+
+  <body>
+    <div class="cursor" aria-hidden="true"></div>
+
+    <nav class="nav">
+      <a class="nav__brand" href="#top">
+        <span class="nav__dot"></span>
+        <span id="site-name"></span>
+      </a>
+      <div class="nav__links">
+        <a href="#work">Роботи</a>
+        <a href="#process">Процес</a>
+        <a href="#contact">Контакт</a>
+        <button class="nav__theme" id="theme-toggle" type="button" aria-label="Змінити тему">◐</button>
+      </div>
+    </nav>
+
+    <header class="hero" id="top">
+      <p class="mono">Портфоліо 2026 — Roman Kasianenko</p>
+      <h1 class="hero__title">
+        <span class="hero__line"><span>Гарний</span></span>
+        <span class="hero__line"><span>Дизайн</span></span>
+        <span class="hero__line"><span>для вашого <em>Бізнесу</em></span></span>
+      </h1>
+      <div class="hero__meta">
+        <p id="bio"></p>
+        <div>
+          <p class="mono">Роль</p>
+          <p id="role"></p>
+        </div>
+        <div>
+          <p class="mono">Фокус</p>
+          <p>UX/UY · Design systems · Web design</p>
+        </div>
+        <div>
+          <p class="mono">Статус</p>
+          <p>Вільний для нових проєктів</p>
+        </div>
+      </div>
+    </header>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Product design</span><span>✦</span><span>Design systems</span><span>✦</span><span>Web</span><span>✦</span><span>Research</span><span>✦</span><span>Prototyping</span><span>✦</span>
+        <span>Product design</span><span>✦</span><span>Design systems</span><span>✦</span><span>Web</span><span>✦</span><span>Research</span><span>✦</span><span>Prototyping</span><span>✦</span>
+      </div>
+    </div>
+
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Вибрані <em>роботи</em></h2>
+          <p class="mono" id="count"></p>
+        </div>
+        <div class="filters" id="filters"></div>
+        <div class="grid" id="grid"></div>
+      </div>
+    </section>
+
+    <section class="section section--border" id="process">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Як я <em>працюю</em></h2>
+        </div>
+        <ol class="process">
+          <li>
+            <span class="mono">01</span>
+            <h3>Дослідження</h3>
+            <p>Інтерв’ю, аудит, аналітика. Перш ніж малювати, розумію, що саме ламається і чому.</p>
+          </li>
+          <li>
+            <span class="mono">02</span>
+            <h3>Структура</h3>
+            <p>User Flow, сценарії, інформаційна архітектура. Рішення, які можна захистити цифрами.</p>
+          </li>
+          <li>
+            <span class="mono">03</span>
+            <h3>Візуал і система</h3>
+            <p>Типографіка, сітка, компоненти у Figma</p>
+          </li>
+          <li>
+            <span class="mono">04</span>
+            <h3>Запуск</h3>
+            <p>Хендофф, QA дизайну в коді, підтримка сайту після релізу.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--border" id="contact">
+      <div class="wrap">
+        <p class="mono">Є задача? Напишіть</p>
+        <a class="contact__mail" id="mail" href="#"></a>
+        <div class="socials">
+          <a href="#" target="_blank" rel="noopener">Behance ↗</a>
+          <a href="#" target="_blank" rel="noopener">Dribbble ↗</a>
+          <a href="#" target="_blank" rel="https://t.me/Vidyhfh">Telegram ↗</a>
+          <a href="#" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+        <footer class="footer mono">
+          <span>© 2026</span>
+          <span>Зроблено вручну</span>
+        </footer>
+      </div>
+    </section>
+
+    <div class="case" id="case" aria-hidden="true">
+      <div class="wrap case__inner" id="case-content"></div>
+    </div>
+    <button class="case__close" id="case-close" type="button">Закрити ✕</button>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
